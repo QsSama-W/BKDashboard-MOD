@@ -1,0 +1,44 @@
+{
+  "modules": [
+    {
+      "name": "frp",
+      "version": "1.0.0",
+      "desc": "frp 内网穿透：frpc 多连接 / frps 单实例的安装、启停、配置与日志",
+      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/frp-1.0.0.zip",
+      "sha256": "d6dc15c41d2e37e7ca4a70473c0941fd2cc404fe4d2cf9709b51facd19075c3f",
+      "size": 11949
+    },
+    {
+      "name": "cftun",
+      "version": "1.0.0",
+      "desc": "Cloudflare 账号隧道：安装 cloudflared、隧道与 ingress、DNS 绑定、启停",
+      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/cftun-1.0.0.zip",
+      "sha256": "d4cd459b2477dd2d689fd0190c36b746eccf82a607d4a5d804fe67c5d13ed748",
+      "size": 12008
+    },
+    {
+      "name": "argo",
+      "version": "1.0.0",
+      "desc": "Cloudflare 快速隧道：免账号把本地服务临时暴露到公网（trycloudflare.com）",
+      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/argo-1.0.0.zip",
+      "sha256": "fa3aaad0d9cffe5b3d48f133032a0544b0c2293c2829beaa20a037dc4de85c03",
+      "size": 10619
+    },
+    {
+      "name": "warp",
+      "version": "1.1.0",
+      "desc": "给纯 IPv6 主机套一个 WARP 的 IPv4 出口，只允许接管一个协议栈",
+      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/warp-1.1.0.zip",
+      "sha256": "62aa7a45c4e53f233f1ba1c0fb0dcd94f7e199a2706ce6437d7acf34eb42adab",
+      "size": 12379
+    },
+    {
+      "name": "singbox",
+      "version": "1.0.0",
+      "desc": "sing-box 状态、入站、分享链接、交互式安装与服务启停",
+      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/singbox-1.0.0.zip",
+      "sha256": "f8b58c8640b269cbe5b375913022c926986bde4e41715a51c58d9a70455f4f7b",
+      "size": 8516
+    }
+  ]
+}
