@@ -26,11 +26,11 @@
     },
     {
       "name": "warp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "desc": "给纯 IPv6 主机套一个 WARP 的 IPv4 出口，只允许接管一个协议栈",
-      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/warp-1.1.0.zip",
-      "sha256": "62aa7a45c4e53f233f1ba1c0fb0dcd94f7e199a2706ce6437d7acf34eb42adab",
-      "size": 12379
+      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/warp-V1.2.0.zip",
+      "sha256": "6d8945c910b83810a028e567485f3fb82404662d3bc0a97e04c21b034bb36ede",
+      "size": 19251
     },
     {
       "name": "singbox",
