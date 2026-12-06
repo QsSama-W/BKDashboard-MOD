@@ -42,10 +42,10 @@
     },
     {
       "name": "f2bfw",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "desc": "自动向防火墙添加F2B封禁的IP",
-      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/f2bfw-V1.0.0.zip",
-      "sha256": "790c1d88e40c21288d0c1f4181590cfccf29f225a5c27bda34371c97d256f89b",
+      "url": "https://raw.githubusercontent.com/QsSama-W/BKDashboard-MOD/main/packages/f2bfw-V1.1.0.zip",
+      "sha256": "ba3764f17690cdf486cee030e839d60e701ec457036d5ccc0ae6200948c13558",
       "size": 28678
     }
   ]
